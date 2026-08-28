@@ -1,0 +1,31 @@
+# ── Python / build artefacts
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+build/
+dist/
+
+# ── Data & model weights (too large to track)
+data/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# ── Secrets
+.env
+*.token
+
+# ── Tooling
+wandb/
+.DS_Store
+
+# ── Compiled report aux (keep main.pdf out of source control)
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg
+report/*.toc

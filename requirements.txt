@@ -1,0 +1,23 @@
+# Python / data science stack
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24
+matplotlib>=3.7
+scikit-learn>=1.3
+scipy>=1.11
+umap-learn>=0.5
+Pillow>=10.0
+jupyter>=1.0
+timm>=0.9
+
+# Transformers / CLIP
+transformers>=4.40
+# OpenAI CLIP installs from git (no PyPI wheel named simply "clip"):
+#   pip install git+https://github.com/openai/CLIP.git
+# Alternatively use OpenCLIP instead:
+open_clip_torch>=2.24
+
+# Metrics / misc
+ftfy
+regex
+tqdm
